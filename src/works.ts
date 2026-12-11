@@ -20,61 +20,61 @@ export interface Work {
 
 // ↓↓↓ 在这里增删你的作品。tags 就是分类，同一分类可以放任意多个视频 ↓↓↓
 export const works: Work[] = [
-  // ---- jcdn 上的视频（同服务器，Nginx 把 /v/ 转给本机 jcdn）：用网站自己的播放器 ----
+  // ---- cdn.jurina.org 上的视频：用网站自己的播放器 ----
   {
     id: 'pidu-justice',
     title: '郫都司法一直在您身边',
     tags: ['宣传片'],
-    src: '/v/d2LB3Jse',
+    src: 'https://cdn.jurina.org/v/d2LB3Jse',
     poster: './posters/郫都司法.webp',
   },
   {
     id: 'qingtian',
     title: '一份清甜予你热烈',
     tags: ['广告'],
-    src: '/v/5d7GCkYz',
+    src: 'https://cdn.jurina.org/v/5d7GCkYz',
     poster: './posters/一份清甜.webp',
   },
   {
     id: 'lotus-sutra',
     title: '妙法莲华经',
     tags: ['MV'],
-    src: '/v/NYCkQDI8',
+    src: 'https://cdn.jurina.org/v/NYCkQDI8',
     poster: './posters/妙法莲华经.webp',
   },
   {
     id: 'golden-childhood',
     title: '金色童年',
     tags: ['MV'],
-    src: '/v/sZvhfbjz',
+    src: 'https://cdn.jurina.org/v/sZvhfbjz',
     poster: './posters/金色童年.webp',
   },
   {
     id: 'wahaha-ad',
     title: '娃哈哈 AD 钙奶广告',
     tags: ['广告'],
-    src: '/v/dz3fG332',
+    src: 'https://cdn.jurina.org/v/dz3fG332',
     poster: './posters/哇哈哈.webp',
   },
   {
     id: 'at-least-you',
     title: '至少还有你',
     tags: ['MV'],
-    src: '/v/CLQIO6oB',
+    src: 'https://cdn.jurina.org/v/CLQIO6oB',
     poster: './posters/至少还有你.webp',
   },
   {
     id: 'ceair',
     title: '东航宣传片',
     tags: ['宣传片'],
-    src: '/v/i3eKFB0t',
+    src: 'https://cdn.jurina.org/v/i3eKFB0t',
     poster: './posters/东航宣传片.webp',
   },
   {
     id: 'train-happiness',
     title: '火车拉来的幸福生活',
     tags: ['纪录片'],
-    src: '/v/YZ3m0hYh',
+    src: 'https://cdn.jurina.org/v/YZ3m0hYh',
     poster: './posters/火车拉来的幸福生活.webp',
   },
 
