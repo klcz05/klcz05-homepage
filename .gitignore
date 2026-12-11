@@ -1,0 +1,6 @@
+node_modules
+dist
+
+# 本地测试视频，不上传
+public/videos/2026-08-23 08-00-44_1_2.mp4
+public/posters/*.png

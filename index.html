@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 禁止搜索引擎收录、跟踪链接、缓存快照、显示摘要和图片 -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>klcz05 · 作品集</title>
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+    </div>
+
+
+
+    <main id="top">
+      <section class="hero">
+        <h1 id="hero-title"></h1>
+        <p class="lead" id="intro"></p>
+        <a class="btn" href="#works">浏览作品</a>
+      </section>
+
+      <section id="works" class="section">
+        <div class="section-head">
+          <h2>作品</h2>
+          <div class="filters" id="filters" role="tablist"></div>
+        </div>
+        <div class="grid" id="grid"></div>
+      </section>
+
+
+      <section id="contact" class="section">
+        <div class="glass panel center">
+          <h2>联系我</h2>
+          <div class="links" id="links"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer"></footer>
+
+    <div class="modal" id="modal" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-body glass" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-close aria-label="关闭">✕</button>
+        <div id="player-mount"></div>
+        <div class="modal-info">
+          <div>
+            <h3 id="modal-title"></h3>
+            <p id="modal-desc"></p>
+          </div>
+          <a class="btn bili-link" id="modal-bili" target="_blank" rel="noopener" hidden>去 B 站看高清</a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
